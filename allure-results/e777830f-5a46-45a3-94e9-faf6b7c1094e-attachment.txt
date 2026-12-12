@@ -1,0 +1,19 @@
+Customer Number Found in Table: Customer-00000002160
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002160
+	
+CustomerNew1
+	
+Qedge
+	
+8675432311
+	
+7867511665
+	
+Rp 0.00

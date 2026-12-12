@@ -1,0 +1,24 @@
+Supplier Number Found in Table: Supplier-00000002874
+Complete Supplier Row:
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002874
+	
+Rahul1
+	
+Qedge
+	
+987654875652
+	
+876534113
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

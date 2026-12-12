@@ -1,0 +1,50 @@
+{
+"suppliers":[
+{
+"SupplierName":"Bhavani",
+"Address":"Hyd1",
+"city":"Manikonda",
+"Country":"India",
+"cperson":"Qedge",
+"Pnumber":"7875644465",
+"Email":"Test11@gmail.com",
+"mnumber":"889767876",
+"Notes":"New Supplier"
+},
+{
+"SupplierName":"Tech1Suppliers",
+"Address":"Hyd765",
+"city":"madhapur",
+"Country":"India",
+"cperson":"Qedge67",
+"Pnumber":"78756653456",
+"Email":"Tester1@gmail.com",
+"mnumber":"88976787654",
+"Notes":"New Supplier12"
+}
+],
+"Customers":[
+{
+"customerName":"wksys",
+"Address":"Hyd2745",
+"city":"Kukatpallly253",
+"Country":"India",
+"cperson":"Qedge234",
+"Pnumber":"7875665566757",
+"Email":"Tester43@gmail.com",
+"mnumber":"8897666787654",
+"Notes":"New customer544"  
+},
+{
+"customerName":"TcsSystem1",
+"Address":"Hyd745",
+"city":"Kukatpallly67",
+"Country":"India",
+"cperson":"Qedge23674",
+"Pnumber":"787566556",
+"Email":"Tester4566@gmail.com",
+"mnumber":"889767654",
+"Notes":"New customer1555"  
+}
+]
+}

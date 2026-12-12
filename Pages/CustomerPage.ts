@@ -109,7 +109,6 @@ console.log('Customer Number Found in Table: ' + this.expNumber);
 
 console.log('Complete Customer Row:');
 console.log(await supplierRow.innerText());
-console.log('Complete Customer Row:');
 }
 
 }

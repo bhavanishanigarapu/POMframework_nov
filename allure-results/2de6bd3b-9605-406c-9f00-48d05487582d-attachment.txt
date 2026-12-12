@@ -1,0 +1,5 @@
+Customer Number Found in Table: Customer-00000002165
+Complete Customer Row:
+		
+Sale Now
+	Sales	Customer-00000002165	qud	QedgeTech	876565565	4354545	Rp 0.00

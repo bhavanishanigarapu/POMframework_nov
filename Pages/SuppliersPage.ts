@@ -1,5 +1,4 @@
 import { expect, Locator, Page } from "@playwright/test";
-
 //1.	page: Page declares a variable with the Page type.
 //2.	constructor(page: Page) receives the browser page object.
 //3.	this.page = page assigns the received page object to the class variable.
@@ -110,11 +109,9 @@ await expect(supplierRow).toContainText(this.expNumber);
 // Step 8: Print Complete Row
 console.log('Supplier Number Found in Table: ' + this.expNumber);
 
-console.log('Complete Supplier Row:');
-console.log(await supplierRow.innerText());
+console.log('Complete Supplier Row:'+await supplierRow.innerText());
+//console.log(await supplierRow.innerText());
 console.log('Complete Supplier Row:');
 }
 
-}   
-
-
+}  

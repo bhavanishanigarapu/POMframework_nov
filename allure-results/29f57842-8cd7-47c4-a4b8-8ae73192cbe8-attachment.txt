@@ -1,0 +1,23 @@
+Supplier Number Found in Table: Supplier-00000002885
+Complete Supplier Row:	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002885
+	
+XLStech1
+	
+Achyu
+	
+765432145435
+	
+765445323
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

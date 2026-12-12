@@ -1,0 +1,23 @@
+Supplier Number Found in Table: Supplier-00000002883
+Complete Supplier Row:	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000002883
+	
+Bhavani
+	
+Qedge
+	
+7875644465
+	
+889767876
+	
+Rp 0.00
+	
+No
+Complete Supplier Row:

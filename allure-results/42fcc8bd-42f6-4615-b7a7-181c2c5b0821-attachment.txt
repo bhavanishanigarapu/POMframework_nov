@@ -1,0 +1,19 @@
+Customer Number Found in Table: Customer-00000002161
+Complete Customer Row:
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002161
+	
+wksys
+	
+Qedge234
+	
+7875665566757
+	
+8897666787654
+	
+Rp 0.00
