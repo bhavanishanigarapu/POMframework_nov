@@ -17,13 +17,13 @@ test.describe('Erp Modules Inventory',()=>{
     })
     test('Customer Module',async({customerpage})=>{
         await customerpage.addCustomer(
-            'CustomerNew1',
-            'Hyd',
-            'SrNagar1',
-            'India',
-            'Qedge',
-            '8675432311',
-            'test111@gmail.com',
+            'CustomerNew12',
+            'Hyd3',
+            'SrNagar13',
+            'India3',
+            'Qedge3',
+            '86754323113',
+            'test1113@gmail.com',
             '7867511665',
             'New Customer1'
         )
